@@ -1,0 +1,7 @@
+# One entry per section. Each appears in the top tabs and on the home page.
+- title: Projects
+  url: /projects/
+  summary: Things I've been building and tinkering with.
+- title: Blog
+  url: /blog/
+  summary: Notes and writing.

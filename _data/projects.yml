@@ -1,0 +1,24 @@
+- repo: sm-mongodb-dev
+  title: MongoDB on K3s
+  summary: A development environment for running MongoDB on a self-managed K3s cluster on AWS.
+  tags: [Terraform, Kubernetes, MongoDB]
+- repo: containers-dev
+  title: Container & image builds
+  summary: Packer and Docker definitions for development images, plus small containerised utilities.
+  tags: [Packer, Docker, Shell]
+- repo: nginx-helm-chart-validation-dev
+  title: Helm chart validation
+  summary: A GitHub Actions workflow that lints, renders, unit tests and schema-checks an nginx Helm chart.
+  tags: [Helm, GitHub Actions]
+- repo: upcoming-tv-shows
+  title: Upcoming TV shows
+  summary: A serverless Python job that uses an LLM to look up next-season premiere dates.
+  tags: [Python, AWS Lambda, Docker]
+- repo: cloudflare-infra
+  title: Cloudflare infrastructure
+  summary: The Cloudflare setup behind my personal development projects, including a relay Worker.
+  tags: [Cloudflare Workers, JavaScript]
+- repo: mof-tracker
+  title: Movement of Funds
+  summary: An in-progress exploration of how money moves, drawing on government, market and crypto data.
+  tags: [Python, APIs]

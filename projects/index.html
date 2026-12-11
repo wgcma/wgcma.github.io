@@ -1,0 +1,20 @@
+---
+layout: default
+title: Projects
+description: Personal projects by Wing Cheung Ma.
+---
+<section class="hero">
+  <h1>Projects</h1>
+  <p class="lead">Things I&rsquo;ve been building and tinkering with.</p>
+</section>
+
+<div class="grid two">
+  {% for p in site.data.projects %}
+  <article class="card link">
+    <h2><a href="https://github.com/wgcma/{{ p.repo }}">{{ p.title | escape }}</a></h2>
+    <p>{{ p.summary | escape }}</p>
+    <ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+  </article>
+  {% endfor %}
+</div>
+<p class="more"><a href="https://github.com/wgcma?tab=repositories">All repositories &rarr;</a></p>

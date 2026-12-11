@@ -1,0 +1,7 @@
+title: Wing Cheung Ma
+url: https://wingcheungma.dev
+# Files that should not be published
+exclude:
+  - README.md
+  - my_env
+  - preview.sh

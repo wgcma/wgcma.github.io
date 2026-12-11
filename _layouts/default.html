@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: 'The personal website of Wing Cheung Ma.' | escape }}">
+  {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="/">{{ site.title }}</a>
+    <nav aria-label="Main">
+      {% for item in site.data.nav %}<a href="{{ item.url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+{{ content }}
+  </main>
+  <footer class="site-footer wrap">
+    <div class="contact">
+      <h2>Get in touch</h2>
+      <p><a href="https://www.linkedin.com/in/wing-cheung-ma-120a1933">LinkedIn</a> &middot; <a href="https://github.com/wgcma">GitHub</a></p>
+    </div>
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</span>
+  </footer>
+</body>
+</html>
